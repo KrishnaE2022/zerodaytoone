@@ -1,0 +1,747 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Mirrored from somparix.co.com/faq.html by HTTrack Website Copier/3.x [XR&CO'2014], Thu, 14 Aug 2025 08:34:42 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=UTF-8" /><!-- /Added by HTTrack -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ - Somparix</title>
+    <link rel="manifest" href="site.webmanifest">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --black: #0a0a0a;
+            --red: #ff3b3b;
+            --green: #00ff88;
+            --white: #ffffff;
+            --gray: #1a1a1a;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            background: var(--black);
+            color: var(--white);
+            line-height: 1.6;
+        }
+
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(10, 10, 10, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 999;
+            padding: 20px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            background: linear-gradient(45deg, var(--green), var(--red));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+            align-items: center;
+        }
+
+        .nav-links a {
+            color: var(--white);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--green);
+        }
+
+        /* Main Content */
+        .content-wrapper {
+            max-width: 900px;
+            margin: 100px auto 50px;
+            padding: 0 20px;
+        }
+
+        .page-header {
+            text-align: center;
+            margin-bottom: 50px;
+            padding: 40px 0;
+            background: linear-gradient(135deg, rgba(0, 255, 136, 0.1), rgba(255, 59, 59, 0.1));
+            border-radius: 20px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .page-header::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, var(--green) 0%, transparent 70%);
+            opacity: 0.05;
+            animation: rotate 30s linear infinite;
+        }
+
+        @keyframes rotate {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            background: linear-gradient(45deg, var(--green), var(--red));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            position: relative;
+            z-index: 1;
+        }
+
+        .search-container {
+            max-width: 500px;
+            margin: 0 auto 40px;
+        }
+
+        .search-box {
+            width: 100%;
+            padding: 15px 20px;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            color: var(--white);
+            font-size: 16px;
+            transition: all 0.3s;
+        }
+
+        .search-box:focus {
+            outline: none;
+            border-color: var(--green);
+            background: rgba(255, 255, 255, 0.08);
+            box-shadow: 0 0 0 3px rgba(0, 255, 136, 0.1);
+        }
+
+        .search-box::placeholder {
+            color: rgba(255, 255, 255, 0.4);
+        }
+
+        /* Category Tabs */
+        .category-tabs {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .category-tab {
+            padding: 10px 20px;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 25px;
+            color: rgba(255, 255, 255, 0.7);
+            cursor: pointer;
+            transition: all 0.3s;
+            font-size: 14px;
+        }
+
+        .category-tab:hover {
+            background: rgba(255, 255, 255, 0.1);
+            color: var(--white);
+        }
+
+        .category-tab.active {
+            background: linear-gradient(45deg, var(--green), var(--red));
+            color: var(--white);
+            border-color: transparent;
+        }
+
+        /* FAQ Items */
+        .faq-section {
+            margin-bottom: 40px;
+        }
+
+        .faq-category-title {
+            color: var(--green);
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid rgba(0, 255, 136, 0.3);
+        }
+
+        .faq-item {
+            background: rgba(26, 26, 26, 0.5);
+            border-radius: 10px;
+            margin-bottom: 15px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            overflow: hidden;
+            transition: all 0.3s;
+        }
+
+        .faq-item:hover {
+            border-color: var(--green);
+            box-shadow: 0 5px 15px rgba(0, 255, 136, 0.1);
+        }
+
+        .faq-question {
+            padding: 20px;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: background 0.3s;
+        }
+
+        .faq-question:hover {
+            background: rgba(255, 255, 255, 0.05);
+        }
+
+        .faq-question h3 {
+            margin: 0;
+            font-size: 1.1rem;
+            color: var(--white);
+            flex: 1;
+        }
+
+        .faq-icon {
+            width: 24px;
+            height: 24px;
+            position: relative;
+            flex-shrink: 0;
+            margin-left: 20px;
+        }
+
+        .faq-icon::before,
+        .faq-icon::after {
+            content: '';
+            position: absolute;
+            background: var(--green);
+            transition: all 0.3s;
+        }
+
+        .faq-icon::before {
+            width: 100%;
+            height: 2px;
+            top: 50%;
+            left: 0;
+            transform: translateY(-50%);
+        }
+
+        .faq-icon::after {
+            width: 2px;
+            height: 100%;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .faq-item.active .faq-icon::after {
+            transform: translateX(-50%) rotate(90deg);
+            opacity: 0;
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+        }
+
+        .faq-item.active .faq-answer {
+            max-height: 500px;
+        }
+
+        .faq-answer-content {
+            padding: 0 20px 20px;
+            color: rgba(255, 255, 255, 0.8);
+        }
+
+        .faq-answer-content p {
+            margin-bottom: 10px;
+        }
+
+        .faq-answer-content ul {
+            margin: 10px 0 10px 20px;
+        }
+
+        .faq-answer-content li {
+            margin-bottom: 5px;
+        }
+
+        .faq-answer-content a {
+            color: var(--green);
+            text-decoration: none;
+        }
+
+        .faq-answer-content a:hover {
+            text-decoration: underline;
+        }
+
+        /* Contact Section */
+        .contact-section {
+            background: linear-gradient(135deg, rgba(0, 255, 136, 0.1), rgba(255, 59, 59, 0.1));
+            border-radius: 20px;
+            padding: 40px;
+            text-align: center;
+            margin-top: 60px;
+        }
+
+        .contact-section h2 {
+            color: var(--green);
+            margin-bottom: 20px;
+        }
+
+        .contact-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+
+        .contact-btn {
+            padding: 12px 25px;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 10px;
+            color: var(--white);
+            text-decoration: none;
+            transition: all 0.3s;
+        }
+
+        .contact-btn:hover {
+            background: rgba(255, 255, 255, 0.1);
+            border-color: var(--green);
+            transform: translateY(-2px);
+        }
+
+        /* Mobile Menu */
+        .mobile-menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--white);
+            font-size: 24px;
+            cursor: pointer;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--gray);
+            padding: 40px 20px;
+            margin-top: 60px;
+            text-align: center;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                background: var(--gray);
+                flex-direction: column;
+                padding: 20px;
+            }
+
+            .nav-links.active {
+                display: flex;
+            }
+
+            .mobile-menu-toggle {
+                display: block;
+            }
+
+            h1 {
+                font-size: 2rem;
+            }
+
+            .category-tabs {
+                justify-content: flex-start;
+                overflow-x: auto;
+                padding-bottom: 10px;
+            }
+
+            .contact-section {
+                padding: 30px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <a href="index-2.html" class="logo">SOMPARIX</a>
+            <div class="nav-links" id="navLinks">
+                <a href="index-2.html">Home</a>
+                <a href="privacy.html">Privacy</a>
+                <a href="terms.html">Terms</a>
+                <a href="faq.html">FAQ</a>
+                <a href="compliance.html">Compliance</a>
+                <a href="bug-bounty.html">Bug Bounty</a>
+            </div>
+            <button class="mobile-menu-toggle" onclick="toggleMobileMenu()">☰</button>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="content-wrapper">
+        <div class="page-header">
+            <h1>Frequently Asked Questions</h1>
+            <p style="color: rgba(255, 255, 255, 0.6);">Find answers to common questions about Somparix</p>
+        </div>
+
+        <!-- Search Box -->
+        <div class="search-container">
+            <input type="text" class="search-box" placeholder="Search FAQ..." id="searchBox" onkeyup="searchFAQ()">
+        </div>
+
+        <!-- Category Tabs -->
+        <div class="category-tabs">
+            <div class="category-tab active" onclick="filterCategory('all')">All</div>
+            <div class="category-tab" onclick="filterCategory('general')">General</div>
+            <div class="category-tab" onclick="filterCategory('security')">Security</div>
+            <div class="category-tab" onclick="filterCategory('wallet')">Hardware Wallet</div>
+            <div class="category-tab" onclick="filterCategory('dex')">DEX Integration</div>
+            <div class="category-tab" onclick="filterCategory('support')">Support</div>
+        </div>
+
+        <!-- FAQ Sections -->
+        <div class="faq-section" data-category="general">
+            <h2 class="faq-category-title">General Questions</h2>
+            
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <h3>What is Somparix?</h3>
+                    <div class="faq-icon"></div>
+                </div>
+                <div class="faq-answer">
+                    <div class="faq-answer-content">
+                        <p>Somparix is a state-of-the-art hardware wallet designed to provide maximum security for your cryptocurrency assets. Our device uses military-grade encryption and secure element chips to protect your private keys from online and offline threats.</p>
+                        <p>Key features include:</p>
+                        <ul>
+                            <li>Support for 1000+ cryptocurrencies</li>
+                            <li>Direct DEX integration (PancakeSwap, Uniswap, etc.)</li>
+                            <li>Mobile and desktop compatibility</li>
+                            <li>Secure backup and recovery options</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <h3>How does a hardware wallet work?</h3>
+                    <div class="faq-icon"></div>
+                </div>
+                <div class="faq-answer">
+                    <div class="faq-answer-content">
+                        <p>A hardware wallet stores your private keys offline in a secure chip, isolated from internet-connected devices. When you want to make a transaction, the wallet signs it internally and only transmits the signed transaction to the blockchain, never exposing your private keys.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <h3>Why choose Somparix over other wallets?</h3>
+                    <div class="faq-icon"></div>
+                </div>
+                <div class="faq-answer">
+                    <div class="faq-answer-content">
+                        <p>Somparix offers several advantages:</p>
+                        <ul>
+                            <li>Advanced security with CC EAL5+ certified secure element</li>
+                            <li>Seamless DEX integration for decentralized trading</li>
+                            <li>User-friendly interface suitable for beginners and experts</li>
+                            <li>Competitive pricing with premium features</li>
+                            <li>24/7 customer support</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="faq-section" data-category="security">
+            <h2 class="faq-category-title">Security</h2>
+            
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <h3>How secure is Somparix?</h3>
+                    <div class="faq-icon"></div>
+                </div>
+                <div class="faq-answer">
+                    <div class="faq-answer-content">
+                        <p>Somparix employs multiple layers of security:</p>
+                        <ul>
+                            <li>Secure element chip (CC EAL5+ certified)</li>
+                            <li>PIN protection with auto-wipe after failed attempts</li>
+                            <li>Encrypted Bluetooth and USB connections</li>
+                            <li>Tamper-evident packaging</li>
+                            <li>Open-source firmware for transparency</li>
+                        </ul>
+                        <p>Your private keys never leave the device and cannot be extracted, even with physical access.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <h3>What happens if I lose my device?</h3>
+                    <div class="faq-icon"></div>
+                </div>
+                <div class="faq-answer">
+                    <div class="faq-answer-content">
+                        <p>If you lose your Somparix device, your funds remain safe as long as you have your recovery seed phrase. You can restore your wallet on a new Somparix device or compatible wallet using the 24-word recovery phrase you created during setup.</p>
+                        <p><strong>Important:</strong> Never share your recovery phrase with anyone and store it in a secure location.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <h3>Can Somparix be hacked?</h3>
+                    <div class="faq-icon"></div>
+                </div>
+                <div class="faq-answer">
+                    <div class="faq-answer-content">
+                        <p>While no system is 100% hack-proof, Somparix is designed to be extremely resistant to attacks:</p>
+                        <ul>
+                            <li>Offline storage prevents remote hacking</li>
+                            <li>Secure chip resists physical tampering</li>
+                            <li>PIN protection prevents unauthorized access</li>
+                            <li>Regular security audits and updates</li>
+                        </ul>
+                        <p>The biggest security risk is losing your recovery phrase or sharing it with others.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="faq-section" data-category="wallet">
+            <h2 class="faq-category-title">Hardware Wallet</h2>
+            
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <h3>How do I set up my Somparix wallet?</h3>
+                    <div class="faq-icon"></div>
+                </div>
+                <div class="faq-answer">
+                    <div class="faq-answer-content">
+                        <p>Setting up your Somparix is simple:</p>
+                        <ol>
+                            <li>Unbox and connect your device to a computer or phone</li>
+                            <li>Download the Somparix app</li>
+                            <li>Follow the on-screen setup wizard</li>
+                            <li>Create a PIN code</li>
+                            <li>Write down your 24-word recovery phrase</li>
+                            <li>Verify your recovery phrase</li>
+                            <li>Start using your wallet!</li>
+                        </ol>
+                        <p>The entire process takes about 10-15 minutes.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <h3>Which cryptocurrencies does Somparix support?</h3>
+                    <div class="faq-icon"></div>
+                </div>
+                <div class="faq-answer">
+                    <div class="faq-answer-content">
+                        <p>Somparix supports over 1000 cryptocurrencies including:</p>
+                        <ul>
+                            <li>Bitcoin (BTC)</li>
+                            <li>Ethereum (ETH) and all ERC-20 tokens</li>
+                            <li>Binance Smart Chain (BSC) tokens</li>
+                            <li>Polygon (MATIC)</li>
+                            <li>Solana (SOL)</li>
+                            <li>And many more...</li>
+                        </ul>
+                        <p>We regularly add support for new cryptocurrencies through firmware updates.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="faq-section" data-category="dex">
+            <h2 class="faq-category-title">DEX Integration</h2>
+            
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <h3>How does DEX integration work?</h3>
+                    <div class="faq-icon"></div>
+                </div>
+                <div class="faq-answer">
+                    <div class="faq-answer-content">
+                        <p>Somparix connects directly to decentralized exchanges through Web3 integration. You can swap tokens directly from your hardware wallet without transferring funds to an exchange wallet first. All transactions are signed on your device for maximum security.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <h3>Which DEXs are supported?</h3>
+                    <div class="faq-icon"></div>
+                </div>
+                <div class="faq-answer">
+                    <div class="faq-answer-content">
+                        <p>Currently supported DEXs include:</p>
+                        <ul>
+                            <li>Uniswap (Ethereum)</li>
+                            <li>PancakeSwap (BSC)</li>
+                            <li>SushiSwap (Multiple chains)</li>
+                            <li>1inch (Aggregator)</li>
+                        </ul>
+                        <p>More DEX integrations are being added regularly.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="faq-section" data-category="support">
+            <h2 class="faq-category-title">Support & Warranty</h2>
+            
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <h3>What warranty does Somparix offer?</h3>
+                    <div class="faq-icon"></div>
+                </div>
+                <div class="faq-answer">
+                    <div class="faq-answer-content">
+                        <p>All Somparix devices come with a 2-year manufacturer warranty covering defects in materials and workmanship. This does not cover damage from misuse, accidents, or unauthorized modifications.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <h3>How can I contact support?</h3>
+                    <div class="faq-icon"></div>
+                </div>
+                <div class="faq-answer">
+                    <div class="faq-answer-content">
+                        <p>You can reach our support team through:</p>
+                        <ul>
+                            <li>Email: <a href="mailto:support@somparix.co.com">support@somparix.co.com</a></li>
+                            <li>Phone: <a href="tel:+12125853848">+1 (212) 585-3848</a></li>
+                            <li>Live chat on our website (Mon-Fri, 9 AM - 6 PM EST)</li>
+                            <li>Support ticket system in your account dashboard</li>
+                        </ul>
+                        <p>Average response time is under 24 hours.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Contact Section -->
+        <div class="contact-section">
+            <h2>Still Have Questions?</h2>
+            <p style="color: rgba(255, 255, 255, 0.8); margin-bottom: 20px;">
+                Can't find what you're looking for? Our support team is here to help.
+            </p>
+            <div class="contact-buttons">
+                <a href="mailto:contact@somparix.co.com" class="contact-btn">Email Us</a>
+                <a href="tel:+12125853848" class="contact-btn">Call Us</a>
+                <a href="help.html" class="contact-btn">Help Center</a>
+                <a href="contact.html" class="contact-btn">Contact Form</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p style="color: rgba(255, 255, 255, 0.5);">
+            © 2024 Somparix. All rights reserved.<br>
+            1192 1st Ave, New York, NY 10065, United States
+        </p>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        function toggleMobileMenu() {
+            document.getElementById('navLinks').classList.toggle('active');
+        }
+
+        // Toggle FAQ items
+        function toggleFAQ(element) {
+            const faqItem = element.parentElement;
+            const wasActive = faqItem.classList.contains('active');
+            
+            // Close all FAQ items
+            document.querySelectorAll('.faq-item').forEach(item => {
+                item.classList.remove('active');
+            });
+            
+            // Open clicked item if it wasn't active
+            if (!wasActive) {
+                faqItem.classList.add('active');
+            }
+        }
+
+        // Search FAQ
+        function searchFAQ() {
+            const searchTerm = document.getElementById('searchBox').value.toLowerCase();
+            const faqItems = document.querySelectorAll('.faq-item');
+            
+            faqItems.forEach(item => {
+                const question = item.querySelector('h3').textContent.toLowerCase();
+                const answer = item.querySelector('.faq-answer-content').textContent.toLowerCase();
+                
+                if (question.includes(searchTerm) || answer.includes(searchTerm)) {
+                    item.style.display = 'block';
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        }
+
+        // Filter by category
+        function filterCategory(category) {
+            // Update active tab
+            document.querySelectorAll('.category-tab').forEach(tab => {
+                tab.classList.remove('active');
+            });
+            event.target.classList.add('active');
+            
+            // Show/hide sections
+            const sections = document.querySelectorAll('.faq-section');
+            sections.forEach(section => {
+                if (category === 'all' || section.dataset.category === category) {
+                    section.style.display = 'block';
+                } else {
+                    section.style.display = 'none';
+                }
+            });
+        }
+    </script>
+</body>
+
+<!-- Mirrored from somparix.co.com/faq.html by HTTrack Website Copier/3.x [XR&CO'2014], Thu, 14 Aug 2025 08:34:42 GMT -->
+</html>
